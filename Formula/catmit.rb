@@ -5,20 +5,20 @@
 class Catmit < Formula
   desc "AI powered commit message generator"
   homepage "https://github.com/penwyp/catmit"
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/penwyp/catmit/releases/download/v0.2.1/catmit_0.2.1_darwin_amd64.tar.gz"
-      sha256 "74ee06a76ad3fbb70611c9ff5fe768ad3fac036d9c8bbeaf072a369ef4160984"
+      url "https://github.com/penwyp/catmit/releases/download/v0.2.2/catmit_0.2.2_darwin_amd64.tar.gz"
+      sha256 "e598fccd8aaf84200135bc007bad7a7edefc0f8df31910df9c799cb19243563f"
 
       define_method(:install) do
         bin.install "catmit"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/penwyp/catmit/releases/download/v0.2.1/catmit_0.2.1_darwin_arm64.tar.gz"
-      sha256 "0031d2afa24ac09a145fdb30183bcc26a2fb863c1a933ca610c2b7099dbbb53d"
+      url "https://github.com/penwyp/catmit/releases/download/v0.2.2/catmit_0.2.2_darwin_arm64.tar.gz"
+      sha256 "84e5a67a184e9d57dc1d6d9ce3e5ee22afaccf263873146e3b4a231d319f471b"
 
       define_method(:install) do
         bin.install "catmit"
@@ -28,15 +28,15 @@ class Catmit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/penwyp/catmit/releases/download/v0.2.1/catmit_0.2.1_linux_amd64.tar.gz"
-      sha256 "c950398038e34f06cac1e022f9eb99ea0bd755ff7ed21834c3a61a278b4efb70"
+      url "https://github.com/penwyp/catmit/releases/download/v0.2.2/catmit_0.2.2_linux_amd64.tar.gz"
+      sha256 "dcbeb2db0ff37b4cb2aa724c102e6c568cb4494bd67a9584cca9a729579eb02a"
       define_method(:install) do
         bin.install "catmit"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/penwyp/catmit/releases/download/v0.2.1/catmit_0.2.1_linux_arm64.tar.gz"
-      sha256 "9b8eb903c88efa3307e64b2cab089a129980198ecdb7542b6dc06aca4f7e4358"
+      url "https://github.com/penwyp/catmit/releases/download/v0.2.2/catmit_0.2.2_linux_arm64.tar.gz"
+      sha256 "fca51b5532fd9b922e13d8b45879df341ff573c9f66254c09e8380a13a41c5c1"
       define_method(:install) do
         bin.install "catmit"
       end
